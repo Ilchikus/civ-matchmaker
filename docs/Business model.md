@@ -1,5 +1,6 @@
 **Free**: for multiplayer Civ 6 players who uses Discord for matchmaking
 **Paid**: Subscription-based Software/Data as a Service for competitive Civ 6 players who wants to improve in game.
+#think Maybe make it open source? There are a lot of developers in Civ community
 ___
 ## Reference - Tomato.gg
 ![[CleanShot 2025-08-10 at 18.59.49@2x.png]]
