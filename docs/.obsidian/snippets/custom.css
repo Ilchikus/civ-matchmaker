@@ -1,0 +1,33 @@
+body {
+    --code-background: #f5f5f4;
+}
+
+/* Inline code in Reading View and Live Preview */
+.markdown-preview-view code,
+.markdown-source-view.mod-cm6 span.cm-inline-code {
+  color: #e11d48 !important;
+}
+
+/* === Code blocks in READING VIEW === */
+.markdown-preview-view pre code {
+  color: #059669 !important;
+}
+
+/* === Code blocks in LIVE PREVIEW (CodeMirror 6 editor) === */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock,
+.markdown-source-view.mod-cm6 .cm-line span.cm-def,
+.markdown-source-view.mod-cm6 .cm-line span.cm-keyword,
+.markdown-source-view.mod-cm6 .cm-line span.cm-string {
+  color: #059669 !important;
+}
+
+
+.cm-line {
+  padding-top: 0.5rem !important;
+}
+
+.HyperMD-header {
+  padding-top: 1rem !important;
+}
+
+
